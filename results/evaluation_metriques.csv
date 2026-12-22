@@ -1,0 +1,7 @@
+﻿Méthode,P@5 (%),P@10 (%),Temps (ms)
+Couleur - bhattacharyya,99.6,97.8,2.0
+Couleur - correlation,95.6,94.8,2.6
+Couleur - khi2,98.8,97.6,2.7
+Combinée - bhattacharyya,99.6,98.4,9.7
+Combinée - correlation,98.4,98.2,12.1
+Combinée - khi2,99.2,98.8,12.2
